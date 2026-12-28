@@ -19,7 +19,7 @@ public class SauceDemoApplication {
 		WebDriverWait wait=new WebDriverWait(driver,Duration.ofSeconds(20));
 	    driver.findElement(By.xpath("//a[text()='Home']")).click();
 	    driver.findElement(By.xpath("//div[@class='seven columns offset-by-one desktop']/descendant::a[text()='Search']")).click();
-	    
+	    System.out.println("Execution Completed");
 	}
 
 }
