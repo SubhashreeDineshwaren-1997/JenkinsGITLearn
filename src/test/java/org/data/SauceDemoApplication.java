@@ -20,6 +20,7 @@ public class SauceDemoApplication {
 	    driver.findElement(By.xpath("//a[text()='Home']")).click();
 	    driver.findElement(By.xpath("//div[@class='seven columns offset-by-one desktop']/descendant::a[text()='Search']")).click();
 	    System.out.println("Execution Completed");
+		System.out.println("Pipeline Changed");
 	}
 
 }
